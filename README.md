@@ -1,2 +1,2 @@
-# colaborador-practica
-practica de pull request
+#integrantes del equipo
+Darkforce
